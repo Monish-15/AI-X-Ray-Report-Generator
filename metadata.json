@@ -1,0 +1,5 @@
+{
+  "name": "AI X-Ray Report Generator",
+  "description": "An AI-powered system that automatically generates medical diagnostic reports from uploaded X-ray images, with text-to-speech and grounded follow-up Q&A capabilities.",
+  "requestFramePermissions": []
+}
